@@ -41,7 +41,7 @@ const LoginPage = () => {
   return (
     <div className="min-h-screen flex">
       {/* Left Panel */}
-      <div className="hidden lg:flex lg:w-1/2 xl:w-2/5 bg-gradient-to-br from-brand-950 to-surface-card flex-col justify-between p-12 relative overflow-hidden">
+      <div className="hidden lg:flex lg:w-1/2 xl:w-2/5 bg-gradient-to-br from-black via-slate-900 to-purple-950 flex-col justify-between p-12 relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-br from-brand-600/10 to-purple-600/10" />
         <div className="absolute top-1/3 left-1/2 -translate-x-1/2 w-80 h-80 bg-brand-500/10 rounded-full blur-3xl" />
 

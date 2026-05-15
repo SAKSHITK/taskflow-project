@@ -74,7 +74,7 @@ const TaskDetailPage = () => {
         </nav>
 
         {/* Main Card */}
-        <div className="card overflow-hidden">
+        <div className="card overflow-hidden bg-gradient-to-br from-slate-900 to-black border border-purple-500/20 shadow-2xl rounded-3xl">
           {/* Header */}
           <div className="p-6 sm:p-8 border-b border-surface-border">
             <div className="flex flex-col sm:flex-row sm:items-start gap-4">
@@ -144,7 +144,7 @@ const TaskDetailPage = () => {
             {/* Metadata */}
             <div className="mb-6">
               <h3 className="text-sm font-semibold text-gray-400 uppercase tracking-wider mb-3">Details</h3>
-              <div className="card-elevated px-4">
+              <div className="card-elevated px-4 bg-slate-900/60 rounded-2xl border border-slate-700">
                 <InfoRow label="Due Date">
                   {dueDateInfo ? (
                     <span className={dueDateInfo.isOverdue ? 'text-red-400 font-medium' : 'text-gray-200'}>

@@ -7,7 +7,7 @@ import Badge from '../components/ui/Badge';
 import { SkeletonList } from '../components/ui/SkeletonCard';
 
 const StatCard = ({ label, value, icon, color, sublabel }) => (
-  <div className="card p-5 hover:border-brand-500/30 transition-all duration-300 hover:shadow-lg hover:shadow-brand-900/10">
+ <div className="card p-5 bg-gradient-to-br from-slate-900 to-black border border-purple-500/20 rounded-3xl hover:border-purple-400/40 transition-all duration-300 hover:shadow-2xl">
     <div className="flex items-center justify-between mb-4">
       <div className={`w-10 h-10 rounded-xl flex items-center justify-center ${color}`}>
         {icon}
@@ -124,7 +124,7 @@ const DashboardPage = () => {
       )}
 
       {/* Progress Bar */}
-      <div className="card p-6">
+     <div className="card p-6 bg-gradient-to-r from-slate-900 to-black border border-purple-500/20 rounded-3xl">
         <div className="flex items-center justify-between mb-3">
           <h3 className="font-semibold text-white">Overall Progress</h3>
           <span className="text-2xl font-bold text-gradient">{completionRate}%</span>
@@ -142,7 +142,7 @@ const DashboardPage = () => {
       </div>
 
       {/* Recent Tasks */}
-      <div className="card overflow-hidden">
+      <div className="card overflow-hidden bg-gradient-to-br from-slate-900 to-black border border-purple-500/20 rounded-3xl">
         <div className="flex items-center justify-between px-6 py-4 border-b border-surface-border">
           <h3 className="font-semibold text-white">Recent Tasks</h3>
           <Link to="/tasks" className="text-sm text-brand-400 hover:text-brand-300 font-medium transition-colors">
